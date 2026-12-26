@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F/LOK by Lakshman Lokesh — Photography, Hyderabad</title>
+<meta name="description" content="F/LOK by Lakshman Lokesh. Mobile frames. Cinematic feeling. Shot on iPhone. Weddings, corporate events, home celebrations, pre-wedding, brand shoots in Hyderabad.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>/* seasonal before paint */(function(){var d=new Date(),m=d.getMonth()+1,day=d.getDate(),s='';if(m===12&&day>=10&&day<=26)s='christmas';else if((m===12&&day>=27)||(m===1&&day<=2))s='newyear';else if(m===1&&day>=11&&day<=16)s='sankranti';if(s)document.documentElement.dataset.season=s;})();</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="F/LOK logo"><span><strong>F/LOK</strong><small>by Lakshman Lokesh · Hyderabad</small></span></a>
+  <nav class="links"><a href="#about">About</a><a href="#shoots">Shoots</a><a href="#book">Book</a></nav>
+  <div class="nav-actions">
+    <button id="reloadBtn" class="btn ghost" type="button">↻ Reload</button>
+    <a class="btn gold" href="#book">Book a Shoot</a>
+  </div>
+</header>
+<div class="garland" aria-hidden="true"></div>
+
+<section class="hero" id="top">
+  <img class="hero-bg" src="assets/hero-wedding.jpg" alt="Wedding frame">
+  <div class="hero-overlay"></div>
+  <div id="snow" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="pill season-pill" id="seasonPill" hidden></p>
+    <h1>F/LOK</h1>
+    <p class="tag">Every Frame Tells a Story.</p>
+    <p class="sub">Mobile frames. Cinematic feeling.<br>Shot on iPhone · Hyderabad, Telangana</p>
+    <div class="hero-btns"><a class="btn gold big" href="#shoots">Explore Portfolio</a><a class="btn light big" href="#book">Book a Shoot</a></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <p class="label">About</p>
+  <h2>Hi, I am Lakshman Lokesh</h2>
+  <div class="about-grid">
+    <div class="portraits">
+      <img class="portrait-main" src="assets/lakshman-portrait-4x5.jpg" alt="Lakshman Lokesh portrait">
+      <img class="portrait-inset" src="assets/lakshman-camera-3x4.jpg" alt="Lakshman exploring cinema cameras">
+    </div>
+    <div>
+      <p>I shoot honest, cinematic frames on iPhone — weddings, celebrations, corporate moments and brands across Hyderabad.</p>
+      <p class="honest">Shot on iPhone. No DSLR yet — mobile photography, done with a director's eye.</p>
+      <a class="btn gold" href="https://www.instagram.com/flokbylakshman/" target="_blank" rel="noopener">@flokbylakshman</a>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="shoots">
+  <p class="label">Shoots</p>
+  <h2>Tap a column. See the frames.</h2>
+  <div class="columns" id="columns"></div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="section" id="book">
+  <p class="label">Book a Shoot</p>
+  <h2>Tell me about your shoot</h2>
+  <form id="bookForm" class="form" autocomplete="on">
+    <label>Your Name *<input id="fName" required placeholder="Your name"></label>
+    <label>Phone Number<input id="fPhone" type="tel" placeholder="+91"></label>
+    <label>Email<input id="fEmail" type="email" placeholder="you@email.com"></label>
+    <label>Service Required
+      <select id="fService">
+        <option>Wedding Photography</option><option>Corporate Events</option><option>Home Celebrations</option>
+        <option>Pre-Wedding</option><option>Brand Shoots</option><option>Random Frames</option><option>Influencers &amp; Celebrities</option>
+      </select></label>
+    <label>Event Date<input id="fDate" type="date"></label>
+    <label>Location<input id="fLocation" placeholder="Hyderabad"></label>
+    <label class="full">Message<textarea id="fMessage" rows="4" placeholder="Tell me about your shoot"></textarea></label>
+    <a id="sendWhatsApp" class="send wa full" target="_blank" rel="noopener">Send on WhatsApp</a>
+    <a id="sendEmail" class="send em full" target="_blank" rel="noopener">Send on Email</a>
+    <p class="note full">Unable to send! Tap Reload at the top and try again.</p>
+  </form>
+  <p class="contact">Call <a href="tel:+919573397632">+91 95733 97632</a> · <a href="mailto:luckysmart960@gmail.com">luckysmart960@gmail.com</a></p>
+</section>
+
+<footer><img src="assets/logo.png" alt=""><p>F/LOK by Lakshman Lokesh · Shot on iPhone · Hyderabad</p><p id="seasonFooter"></p></footer>
+
+<div class="lightbox" id="lightbox" hidden><button id="lbClose" aria-label="Close">✕</button><img id="lbImg" alt=""></div>
+<script src="script.js"></script>
+</body>
+</html>
